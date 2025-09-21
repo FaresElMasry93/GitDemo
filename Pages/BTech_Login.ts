@@ -49,6 +49,8 @@ export class BTech_Login {
    
     await this.page.keyboard.press('Enter');
     await this.page.waitForTimeout(10000);
+     await this.page.waitForTimeout(10000);
+      await this.page.waitForTimeout(10000);
   }
 
 
