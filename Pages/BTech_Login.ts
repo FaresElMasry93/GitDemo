@@ -51,6 +51,9 @@ export class BTech_Login {
     await this.page.waitForTimeout(10000);
      await this.page.waitForTimeout(10000);
       await this.page.waitForTimeout(10000);
+       await this.page.waitForTimeout(10000);
+         await this.page.waitForTimeout(10000);
+              await this.page.waitForTimeout(10000);
   }
 
 
